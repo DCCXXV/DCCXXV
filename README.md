@@ -4,7 +4,12 @@
     <img src="https://komarev.com/ghpvc/?username=DCCXXV&color=007ec6&style=for-the-badge" alt="Profile views">
 </p>
 
-### site: [dccxxv.dev](https://dccxxv.dev)
+### Personal site: [dccxxv.dev](https://dccxxv.dev)
+
+<br>
+<br>
+
+Also developing [deadlocklytics.net](https://deadlocklytics.net)
 
 <!--
 ## Stack
