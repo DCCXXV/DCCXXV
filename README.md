@@ -6,11 +6,6 @@
 
 ### Personal site: [dccxxv.dev](https://dccxxv.dev)
 
-<br>
-<br>
-
-Also developing [deadlocklytics.net](https://deadlocklytics.net)
-
 <!--
 ## Stack
 
