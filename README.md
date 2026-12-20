@@ -6,6 +6,11 @@
 
 ### Personal site: [dccxxv.dev](https://dccxxv.dev)
 
+project sites:
+- [deadlocklytics.net](https://deadlocklytics.net)
+- [two-players.org](https://two-players.org)
+- [xolz.net](https://xolz.net)
+
 <!--
 ## Stack
 
